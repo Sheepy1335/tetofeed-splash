@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "sheepy1335"
+            }
+        ],
+        "Category": "",
+        "Description": "The Tetofeed VHS rewind/play startup animation for KDE Plasma 6, packaged separately from the full global theme.",
+        "Id": "sheepy.tetofeed.splash",
+        "License": "GPL-3.0-or-later",
+        "Name": "Tetofeed Splash Screen",
+        "Version": "1.1.0"
+    },
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "defaults"
+}
